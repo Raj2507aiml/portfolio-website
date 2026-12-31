@@ -66,3 +66,68 @@ const observer = new IntersectionObserver(
 );
 
 document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+// Floating AI Assistant
+const aiFab = document.getElementById('aiFab');
+const aiPanel = document.getElementById('aiPanel');
+const aiClose = document.getElementById('aiClose');
+const aiMessages = document.getElementById('aiMessages');
+const aiForm = document.getElementById('aiForm');
+const aiInput = document.getElementById('aiInput');
+
+function toggleAI(open) {
+  if (!aiPanel || !aiFab) return;
+  aiPanel.classList.toggle('open', open);
+  aiFab.style.display = open ? 'none' : 'inline-flex';
+}
+
+aiFab?.addEventListener('click', () => toggleAI(true));
+aiClose?.addEventListener('click', () => toggleAI(false));
+
+function getAIReply(q) {
+  const text = q.toLowerCase();
+  if (text.includes('project') || text.includes('work')) {
+    return 'Raj built Daily Work Log (HTML/CSS/JS, Node.js, MySQL), Intern_Pro (React, Vite, Firebase, Vercel), and his Portfolio Website.';
+  }
+  if (text.includes('skill') || text.includes('stack') || text.includes('tech')) {
+    return 'Languages: C, C++, Python, JavaScript. Frontend: HTML, CSS, React. Backend & DB: Node.js, Express, MySQL, Firebase. Tools: Git, GitHub, VS Code, Vercel.';
+  }
+  if (text.includes('edu') || text.includes('college') || text.includes('niet')) {
+    return 'Raj is a 2nd-year B.Tech CSE (AI & ML) student at NIET Noida (Expected 2028), with 73% in 12th (2023) and 80.8% in 10th (2021).';
+  }
+  if (text.includes('achieve') || text.includes('leetcode') || text.includes('codetantra')) {
+    return 'Raj has solved 100+ coding problems on CodeTantra and practices Data Structures & Algorithms on LeetCode.';
+  }
+  if (text.includes('contact') || text.includes('email') || text.includes('phone') || text.includes('hire')) {
+    return 'You can reach Raj at rajcseaiml1234@gmail.com, +91 7786898038, or via GitHub (Raj2507aiml) and LinkedIn (raj-gupta).';
+  }
+  return 'I can help with Raj’s projects, tech stack, education, achievements, or contact details. Try one of the quick buttons below!';
+}
+
+function sendAIQuery(query) {
+  if (!aiMessages || !query.trim()) return;
+  const userMsg = document.createElement('div');
+  userMsg.className = 'ai-msg user';
+  userMsg.textContent = query;
+  aiMessages.appendChild(userMsg);
+
+  const botMsg = document.createElement('div');
+  botMsg.className = 'ai-msg bot';
+  botMsg.textContent = getAIReply(query);
+  aiMessages.appendChild(botMsg);
+  aiMessages.scrollTop = aiMessages.scrollHeight;
+}
+
+aiForm?.addEventListener('submit', (e) => {
+  e.preventDefault();
+  if (!aiInput) return;
+  sendAIQuery(aiInput.value);
+  aiInput.value = '';
+});
+
+document.querySelectorAll('#aiChips button').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const q = btn.getAttribute('data-q');
+    if (q) sendAIQuery(q);
+  });
+});
