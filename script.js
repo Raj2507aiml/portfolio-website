@@ -93,7 +93,7 @@ function getAIReply(q) {
     return 'Languages: C, C++, Python, JavaScript. Frontend: HTML, CSS, React. Backend & DB: Node.js, Express, MySQL, Firebase. Tools: Git, GitHub, VS Code, Vercel.';
   }
   if (text.includes('edu') || text.includes('college') || text.includes('niet')) {
-    return 'Raj is a 2nd-year B.Tech CSE (AI & ML) student at NIET Noida (Expected 2028), with 73% in 12th (2023) and 80.8% in 10th (2021).';
+    return 'Raj is a 3rd-year B.Tech CSE (AI & ML) student at NIET Noida (Expected 2028), with 73% in 12th (2023) and 80.8% in 10th (2021).';
   }
   if (text.includes('achieve') || text.includes('leetcode') || text.includes('codetantra')) {
     return 'Raj has solved 100+ coding problems on CodeTantra and practices Data Structures & Algorithms on LeetCode.';
