@@ -43,9 +43,9 @@ document.querySelectorAll('.acc-trigger').forEach((btn) => {
 });
 
 // Project stack & details toggles
-document.querySelectorAll('.stack-toggle').forEach((btn) => {
+document.querySelectorAll('button.stack-toggle').forEach((btn) => {
   btn.addEventListener('click', () => {
-    const drawerEl = btn.nextElementSibling;
+    const drawerEl = btn.closest('.work-copy')?.querySelector('.stack-drawer');
     const isOpen = drawerEl?.classList.toggle('open');
     const span = btn.querySelector('span');
     if (span) span.textContent = isOpen ? '−' : '+';
