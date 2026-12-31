@@ -587,11 +587,14 @@ body {
   background: linear-gradient(135deg, #171717, #0e0e0e);
   border: 1px solid var(--border);
   border-radius: 1.1rem;
-  padding: 3rem 2rem;
-  min-height: 240px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
+  overflow: hidden;
+}
+
+.media-img {
+  width: 100%;
+  display: block;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
 }
 
 .media-tag {
