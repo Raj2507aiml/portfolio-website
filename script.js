@@ -1,43 +1,58 @@
-// Set current year in footer
+// Footer year
 const yearEl = document.getElementById('year');
 if (yearEl) {
   yearEl.textContent = new Date().getFullYear();
 }
 
-// Theme toggle with localStorage persistence
-const themeToggle = document.getElementById('themeToggle');
-const themeIcon = themeToggle?.querySelector('.theme-icon');
-const savedTheme = localStorage.getItem('theme') || 'dark';
-document.documentElement.setAttribute('data-theme', savedTheme);
-if (themeIcon) {
-  themeIcon.textContent = savedTheme === 'dark' ? '☀️' : '🌙';
-}
-
-themeToggle?.addEventListener('click', () => {
-  const current = document.documentElement.getAttribute('data-theme');
-  const next = current === 'dark' ? 'light' : 'dark';
-  document.documentElement.setAttribute('data-theme', next);
-  localStorage.setItem('theme', next);
-  if (themeIcon) {
-    themeIcon.textContent = next === 'dark' ? '☀️' : '🌙';
+// Top scroll progress bar
+const progressBar = document.getElementById('scrollProgress');
+window.addEventListener('scroll', () => {
+  const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+  const pct = docHeight > 0 ? (window.scrollY / docHeight) * 100 : 0;
+  if (progressBar) {
+    progressBar.style.width = `${pct}%`;
   }
 });
 
-// Mobile menu toggle
-const menuToggle = document.getElementById('menuToggle');
-const navLinks = document.getElementById('navLinks');
-
-menuToggle?.addEventListener('click', () => {
-  navLinks?.classList.toggle('open');
+// Mobile drawer toggle
+const menuBtn = document.getElementById('menuBtn');
+const drawer = document.getElementById('drawer');
+menuBtn?.addEventListener('click', () => {
+  drawer?.classList.toggle('open');
+});
+drawer?.querySelectorAll('a').forEach((link) => {
+  link.addEventListener('click', () => drawer.classList.remove('open'));
 });
 
-navLinks?.querySelectorAll('a').forEach((link) => {
-  link.addEventListener('click', () => {
-    navLinks.classList.remove('open');
+// Toolkit accordion
+document.querySelectorAll('.acc-trigger').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const item = btn.closest('.acc-item');
+    const isActive = item?.classList.contains('active');
+    document.querySelectorAll('.acc-item').forEach((el) => {
+      el.classList.remove('active');
+      const icon = el.querySelector('.acc-icon');
+      if (icon) icon.textContent = '+';
+    });
+    if (!isActive && item) {
+      item.classList.add('active');
+      const icon = item.querySelector('.acc-icon');
+      if (icon) icon.textContent = '−';
+    }
   });
 });
 
-// Scroll reveal animation
+// Project stack & details toggles
+document.querySelectorAll('.stack-toggle').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const drawerEl = btn.nextElementSibling;
+    const isOpen = drawerEl?.classList.toggle('open');
+    const span = btn.querySelector('span');
+    if (span) span.textContent = isOpen ? '−' : '+';
+  });
+});
+
+// Intersection reveal
 const observer = new IntersectionObserver(
   (entries) => {
     entries.forEach((entry) => {
@@ -47,7 +62,7 @@ const observer = new IntersectionObserver(
       }
     });
   },
-  { threshold: 0.12 }
+  { threshold: 0.1 }
 );
 
 document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));

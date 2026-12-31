@@ -1,238 +1,357 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Raj Gupta | AI & ML Student &amp; Full-Stack Developer</title>
+  <title>Raj Gupta — Software Developer &amp; AI/ML Student</title>
   <meta name="description" content="Portfolio of Raj Gupta — B.Tech CSE (AI & ML) student at NIET Noida, full-stack developer, and problem solver." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600;700;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styleprofile.css" />
 </head>
 <body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Header -->
   <header class="navbar" id="navbar">
     <div class="container nav-inner">
-      <a href="#hero" class="logo">Raj<span>.</span></a>
+      <a href="#home" class="brand">
+        <img src="profile (2).png" alt="Raj Gupta" class="brand-avatar" />
+        <span class="brand-name">RAJ<span>.</span></span>
+      </a>
       <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
         <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
-        <a href="#achievements">Achievements</a>
+        <a href="#skills">Toolkit</a>
+        <a href="#projects">Work</a>
+        <a href="#journey">Journey</a>
         <a href="#contact">Contact</a>
       </nav>
-      <div class="nav-actions">
-        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" title="Toggle dark/light mode">
-          <span class="theme-icon">☀️</span>
-        </button>
-        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+        <span></span><span></span>
+      </button>
     </div>
   </header>
 
+  <!-- Fullscreen Mobile Drawer -->
+  <div class="drawer" id="drawer">
+    <div class="drawer-inner">
+      <a href="#home" class="drawer-row"><span><em class="mono">01</em> Home</span><span class="arrow">↗</span></a>
+      <a href="#about" class="drawer-row"><span><em class="mono">02</em> About</span><span class="arrow">↗</span></a>
+      <a href="#skills" class="drawer-row"><span><em class="mono">03</em> Toolkit</span><span class="arrow">↗</span></a>
+      <a href="#projects" class="drawer-row"><span><em class="mono">04</em> Selected Work</span><span class="arrow">↗</span></a>
+      <a href="#journey" class="drawer-row"><span><em class="mono">05</em> Journey</span><span class="arrow">↗</span></a>
+      <a href="#contact" class="drawer-row"><span><em class="mono">06</em> Contact</span><span class="arrow">↗</span></a>
+    </div>
+  </div>
+
   <main>
-    <!-- Hero Section -->
-    <section class="hero" id="hero">
-      <div class="container hero-grid">
-        <div class="hero-content reveal">
-          <div class="badge">Available for Internships</div>
-          <h1>Hi, I'm <span class="gradient-text">Raj Gupta</span></h1>
-          <p class="subtitle">B.Tech CSE (AI &amp; ML) Student @ NIET Noida &bull; Full-Stack Developer</p>
-          <p class="hero-desc">
-            Second-year B.Tech student passionate about software development and problem-solving.
-            Building clean, scalable web applications and sharpening Data Structures &amp; Algorithms.
-          </p>
-          <div class="hero-cta">
-            <a href="#projects" class="btn btn-primary">View Projects</a>
-            <a href="#contact" class="btn btn-secondary">Contact Me</a>
-          </div>
-          <div class="social-row">
-            <a href="https://github.com/Raj2507aiml" target="_blank" rel="noopener noreferrer" class="social-pill">GitHub</a>
-            <a href="https://linkedin.com/in/raj-gupta" target="_blank" rel="noopener noreferrer" class="social-pill">LinkedIn</a>
-            <a href="mailto:rajcseaiml1234@gmail.com" class="social-pill">Email</a>
-          </div>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-orbit" aria-hidden="true">
+        <div class="orbit-ring ring-1"></div>
+        <div class="orbit-ring ring-2"></div>
+        <div class="orbit-dot"></div>
+      </div>
+
+      <div class="container hero-stage">
+        <h1 class="hero-display">PORTFOLIO</h1>
+        <div class="hero-portrait-wrap">
+          <img src="profile (2).png" alt="Raj Gupta" class="hero-portrait" />
         </div>
-        <div class="hero-visual reveal">
-          <div class="avatar-ring">
-            <img src="profile (2).png" alt="Raj Gupta" class="avatar" />
+
+        <div class="hero-split">
+          <div class="hero-role">
+            <span class="mono eyebrow">RAJ GUPTA</span>
+            <p>Full-Stack <em class="serif">Developer</em> &amp; AI/ML Student</p>
+          </div>
+          <a href="#contact" class="pill-cta">
+            <span><em class="serif">Contact</em></span>
+            <span class="cta-circle">↗</span>
+          </a>
+        </div>
+
+        <div class="hero-bottom">
+          <div class="status-pill">
+            <span class="lime-dot"></span>
+            <span class="mono">AVAILABLE FOR INTERNSHIPS</span>
+          </div>
+          <div class="hero-anchors mono">
+            <a href="#about">SCROLL TO EXPLORE</a>
+            <a href="#projects">SELECTED WORK</a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- About Section -->
+    <!-- About / Intro -->
     <section class="section" id="about">
-      <div class="container">
-        <h2 class="section-title reveal">About Me</h2>
-        <div class="card about-card reveal">
-          <p>
-            I am a second-year B.Tech student at <strong>Noida Institute of Engineering And Technology (NIET), Noida</strong>,
-            specializing in <strong>Artificial Intelligence and Machine Learning</strong>. I am passionate about software development,
-            full-stack web engineering, and algorithmic problem-solving, and I am actively seeking an internship opportunity to
-            apply and expand my skills in a real-world engineering environment.
-          </p>
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <div class="portrait-frame">
+            <img src="profile (2).png" alt="Raj Gupta" class="about-img" />
+          </div>
+          <p class="mono caption">RAJ GUPTA / DEVELOPER &amp; BUILDER</p>
+        </div>
+        <div class="about-content reveal">
+          <h2 class="metallic-title">Intro</h2>
+          <div class="bio-card">
+            <p>
+              I'm <strong>Raj Gupta</strong>, a second-year B.Tech student at
+              <strong>NIET Noida</strong> specializing in <strong>Artificial Intelligence &amp; Machine Learning</strong>.
+            </p>
+            <p>
+              Passionate about software development, full-stack web engineering, and algorithmic problem-solving.
+              I build clean, responsive applications and am seeking an internship opportunity to apply and expand
+              my skills in a real-world engineering environment.
+            </p>
+            <div class="bio-meta mono">
+              <span>LOC // NOIDA, INDIA</span>
+              <span>DEGREE // B.TECH CSE (AI &amp; ML)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tech Marquee -->
+      <div class="marquee-wrap">
+        <div class="marquee-track mono" id="marqueeTrack">
+          <span>C &middot; C++ &middot; PYTHON &middot; JAVASCRIPT &middot; REACT &middot; NODE.JS &middot; EXPRESS &middot; MYSQL &middot; FIREBASE &middot; GIT &middot; VERCEL &middot;</span>
+          <span>C &middot; C++ &middot; PYTHON &middot; JAVASCRIPT &middot; REACT &middot; NODE.JS &middot; EXPRESS &middot; MYSQL &middot; FIREBASE &middot; GIT &middot; VERCEL &middot;</span>
         </div>
       </div>
     </section>
 
-    <!-- Technical Skills -->
+    <!-- The Toolkit / Skills Accordion -->
     <section class="section" id="skills">
       <div class="container">
-        <h2 class="section-title reveal">Technical Skills</h2>
-        <div class="skills-grid">
-          <div class="card skill-card reveal">
-            <h3>Languages</h3>
-            <div class="tag-list">
-              <span class="tag">C</span>
-              <span class="tag">C++</span>
-              <span class="tag">Python</span>
-              <span class="tag">JavaScript</span>
+        <div class="section-head reveal">
+          <span class="mono eyebrow">THE TOOLKIT / WHAT I BUILD</span>
+          <h2 class="display-title">WHAT I CAN DO</h2>
+        </div>
+
+        <div class="accordion">
+          <div class="acc-item active reveal">
+            <button class="acc-trigger" type="button">
+              <span class="mono acc-num">01 .</span>
+              <span class="acc-title">Programming Languages</span>
+              <span class="acc-icon mono">−</span>
+            </button>
+            <div class="acc-panel">
+              <p>Core languages for Data Structures, Algorithms, and full-stack software engineering.</p>
+              <div class="pill-row">
+                <span class="skill-pill">C</span>
+                <span class="skill-pill">C++</span>
+                <span class="skill-pill">Python</span>
+                <span class="skill-pill">JavaScript</span>
+              </div>
             </div>
           </div>
-          <div class="card skill-card reveal">
-            <h3>Frontend</h3>
-            <div class="tag-list">
-              <span class="tag">HTML5</span>
-              <span class="tag">CSS3</span>
-              <span class="tag">JavaScript</span>
-              <span class="tag">React</span>
+
+          <div class="acc-item reveal">
+            <button class="acc-trigger" type="button">
+              <span class="mono acc-num">02 .</span>
+              <span class="acc-title">Frontend Engineering</span>
+              <span class="acc-icon mono">+</span>
+            </button>
+            <div class="acc-panel">
+              <p>Responsive, accessible interfaces with modern component architecture and smooth transitions.</p>
+              <div class="pill-row">
+                <span class="skill-pill">HTML5</span>
+                <span class="skill-pill">CSS3</span>
+                <span class="skill-pill">JavaScript</span>
+                <span class="skill-pill">React</span>
+                <span class="skill-pill">Vite</span>
+              </div>
             </div>
           </div>
-          <div class="card skill-card reveal">
-            <h3>Backend &amp; Database</h3>
-            <div class="tag-list">
-              <span class="tag">Node.js</span>
-              <span class="tag">Express</span>
-              <span class="tag">MySQL</span>
+
+          <div class="acc-item reveal">
+            <button class="acc-trigger" type="button">
+              <span class="mono acc-num">03 .</span>
+              <span class="acc-title">Backend &amp; Databases</span>
+              <span class="acc-icon mono">+</span>
+            </button>
+            <div class="acc-panel">
+              <p>RESTful APIs, authentication flows, CRUD operations, and relational/cloud data modeling.</p>
+              <div class="pill-row">
+                <span class="skill-pill">Node.js</span>
+                <span class="skill-pill">Express</span>
+                <span class="skill-pill">MySQL</span>
+                <span class="skill-pill">Firebase</span>
+              </div>
             </div>
           </div>
-          <div class="card skill-card reveal">
-            <h3>Tools &amp; Platforms</h3>
-            <div class="tag-list">
-              <span class="tag">Git</span>
-              <span class="tag">GitHub</span>
-              <span class="tag">VS Code</span>
-              <span class="tag">Vercel</span>
-              <span class="tag">Firebase</span>
+
+          <div class="acc-item reveal">
+            <button class="acc-trigger" type="button">
+              <span class="mono acc-num">04 .</span>
+              <span class="acc-title">Tools &amp; Deployment</span>
+              <span class="acc-icon mono">+</span>
+            </button>
+            <div class="acc-panel">
+              <p>Version control, collaborative workflows, and production cloud deployments.</p>
+              <div class="pill-row">
+                <span class="skill-pill">Git</span>
+                <span class="skill-pill">GitHub</span>
+                <span class="skill-pill">VS Code</span>
+                <span class="skill-pill">Vercel</span>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Projects -->
+    <!-- Selected Work -->
     <section class="section" id="projects">
       <div class="container">
-        <h2 class="section-title reveal">Projects</h2>
-        <div class="projects-grid">
-          <article class="card project-card reveal">
-            <div class="project-header">
+        <div class="split-head reveal">
+          <h2 class="display-title">SELECTED WORK<span class="lime">.</span></h2>
+          <p class="split-note">Full-stack applications and web experiences built with clean architecture.</p>
+        </div>
+
+        <div class="work-list">
+          <!-- Project 01 -->
+          <article class="work-row reveal">
+            <div class="work-media">
+              <div class="wire-frame"></div>
+              <div class="media-card">
+                <span class="mono media-tag">FULL-STACK // DEC 2025 – PRESENT</span>
+                <h4>Daily Work Log</h4>
+                <p class="mono media-sub">AUTH &middot; CRUD &middot; DASHBOARD</p>
+              </div>
+            </div>
+            <div class="work-copy">
+              <span class="mono work-idx">01 . &middot; Featured work</span>
               <h3>Daily Work Log</h3>
-              <span class="project-date">Dec 2025 – Present</span>
-            </div>
-            <p class="project-desc">
-              Developed a full-stack application to track daily productivity and log work hours with a clean dashboard interface.
-              Implemented secure user authentication and CRUD operations to manage work entries efficiently.
-            </p>
-            <div class="tag-list">
-              <span class="tag">HTML</span>
-              <span class="tag">CSS</span>
-              <span class="tag">JavaScript</span>
-              <span class="tag">Node.js</span>
-              <span class="tag">MySQL</span>
+              <p class="work-tagline"><em class="serif">Productivity &amp; work-hour tracking platform</em></p>
+              <p class="work-desc">
+                Developed a full-stack application to track daily productivity and log work hours with a clean
+                dashboard interface. Implemented secure user authentication and CRUD operations to manage work entries efficiently.
+              </p>
+              <button class="stack-toggle mono" type="button">Stack &amp; project details <span>+</span></button>
+              <div class="stack-drawer">
+                <p class="mono stack-line">HTML / CSS / JavaScript / Node.js / MySQL</p>
+                <ul>
+                  <li>Secure user authentication and session handling</li>
+                  <li>Full CRUD operations for daily work entries</li>
+                  <li>Clean, responsive productivity dashboard</li>
+                </ul>
+              </div>
             </div>
           </article>
 
-          <article class="card project-card reveal">
-            <div class="project-header">
+          <!-- Project 02 -->
+          <article class="work-row reversed reveal">
+            <div class="work-media">
+              <div class="wire-frame"></div>
+              <div class="media-card">
+                <span class="mono media-tag">REACT + FIREBASE // DEC 2024 – DEC 2025</span>
+                <h4>Intern_Pro</h4>
+                <p class="mono media-sub">TASKS &middot; PROGRESS &middot; VERCEL</p>
+              </div>
+            </div>
+            <div class="work-copy">
+              <span class="mono work-idx">02 . &middot; Full-stack app</span>
               <h3>Intern_Pro</h3>
-              <span class="project-date">Dec 2024 – Dec 2025</span>
-            </div>
-            <p class="project-desc">
-              Developed a full-stack internship and work-tracking platform that enables users to manage tasks, monitor progress,
-              and maintain organised work records through a modern web interface. Implemented user authentication, task tracking,
-              progress management, and responsive dashboard features. Deployed on Vercel and managed with GitHub.
-            </p>
-            <div class="tag-list">
-              <span class="tag">React</span>
-              <span class="tag">Vite</span>
-              <span class="tag">Firebase</span>
-              <span class="tag">Vercel</span>
-              <span class="tag">GitHub</span>
+              <p class="work-tagline"><em class="serif">Internship &amp; work-tracking platform</em></p>
+              <p class="work-desc">
+                Developed a full-stack internship and work-tracking platform that enables users to manage tasks,
+                monitor progress, and maintain organised work records through a modern web interface.
+              </p>
+              <button class="stack-toggle mono" type="button">Stack &amp; project details <span>+</span></button>
+              <div class="stack-drawer">
+                <p class="mono stack-line">React / Vite / Firebase / HTML / CSS / GitHub / Vercel</p>
+                <ul>
+                  <li>User authentication and role-based task tracking</li>
+                  <li>Real-time progress management and responsive dashboard</li>
+                  <li>Deployed on Vercel with GitHub version control</li>
+                </ul>
+              </div>
             </div>
           </article>
 
-          <article class="card project-card reveal">
-            <div class="project-header">
+          <!-- Project 03 -->
+          <article class="work-row reveal">
+            <div class="work-media">
+              <div class="wire-frame"></div>
+              <div class="media-card">
+                <span class="mono media-tag">WEB DESIGN // NOV 2025</span>
+                <h4>Portfolio Website</h4>
+                <p class="mono media-sub">RESPONSIVE &middot; SMOOTH UI</p>
+              </div>
+            </div>
+            <div class="work-copy">
+              <span class="mono work-idx">03 . &middot; Personal site</span>
               <h3>Portfolio Website</h3>
-              <span class="project-date">Nov 2025</span>
-            </div>
-            <p class="project-desc">
-              Designed and developed a responsive personal portfolio to showcase technical skills, projects, and contact information.
-              Implemented smooth navigation, animated transitions, and optimized the site for mobile and desktop views.
-            </p>
-            <div class="tag-list">
-              <span class="tag">HTML</span>
-              <span class="tag">CSS</span>
-              <span class="tag">JavaScript</span>
+              <p class="work-tagline"><em class="serif">Responsive personal developer showcase</em></p>
+              <p class="work-desc">
+                Designed and developed a responsive personal portfolio to showcase technical skills, projects,
+                and contact information with smooth navigation and animated transitions.
+              </p>
+              <button class="stack-toggle mono" type="button">Stack &amp; project details <span>+</span></button>
+              <div class="stack-drawer">
+                <p class="mono stack-line">HTML / CSS / JavaScript / GitHub Pages</p>
+                <ul>
+                  <li>Smooth navigation and intersection-based reveal animations</li>
+                  <li>Optimized for mobile and desktop viewports</li>
+                </ul>
+              </div>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Education -->
-    <section class="section" id="education">
+    <!-- The Journey (Education & Achievements) -->
+    <section class="section" id="journey">
       <div class="container">
-        <h2 class="section-title reveal">Education</h2>
-        <div class="timeline">
-          <div class="card timeline-item reveal">
-            <div class="timeline-head">
-              <h3>Noida Institute of Engineering And Technology (NIET)</h3>
-              <span class="project-date">Expected: 2028</span>
-            </div>
-            <p class="timeline-sub">B.Tech in Computer Science and Engineering (AI &amp; ML) &bull; Noida, India</p>
-          </div>
-          <div class="card timeline-item reveal">
-            <div class="timeline-head">
-              <h3>Smt. Draupadi Devi Tripathi Kanya Intermediate College</h3>
-              <span class="project-date">2023</span>
-            </div>
-            <p class="timeline-sub">Senior Secondary Education &bull; Gorakhpur, India &bull; <strong>73%</strong></p>
-          </div>
-          <div class="card timeline-item reveal">
-            <div class="timeline-head">
-              <h3>Smt. Draupadi Devi Tripathi Kanya Intermediate College</h3>
-              <span class="project-date">2021</span>
-            </div>
-            <p class="timeline-sub">Secondary Education &bull; Gorakhpur, India &bull; <strong>80.8%</strong></p>
-          </div>
+        <div class="section-head reveal">
+          <span class="mono eyebrow">LEARNING / BUILDING / SHIPPING</span>
+          <h2 class="display-title">THE JOURNEY<span class="lime">.</span></h2>
         </div>
-      </div>
-    </section>
 
-    <!-- Achievements -->
-    <section class="section" id="achievements">
-      <div class="container">
-        <h2 class="section-title reveal">Achievements</h2>
-        <div class="achievements-grid">
-          <div class="card achievement-card reveal">
-            <span class="ach-icon">💻</span>
-            <h3>CodeTantra</h3>
-            <p>Solved <strong>100+</strong> coding problems on the CodeTantra platform.</p>
+        <div class="journey-list">
+          <div class="journey-row reveal">
+            <span class="mono j-year">2028 / 01</span>
+            <div class="j-body">
+              <h3>Noida Institute of Engineering And Technology (NIET)</h3>
+              <p>B.Tech in Computer Science and Engineering (AI &amp; ML) &mdash; Noida, India.</p>
+              <div class="j-tags mono"><span>+ AI &amp; ML</span><span>+ Software Engineering</span></div>
+            </div>
+            <span class="j-arrow">↗</span>
           </div>
-          <div class="card achievement-card reveal">
-            <span class="ach-icon">⚡</span>
-            <h3>Problem Solving</h3>
-            <p>Consistently improving problem-solving skills through daily practice and contest participation.</p>
+
+          <div class="journey-row reveal">
+            <span class="mono j-year">2025 / 02</span>
+            <div class="j-body">
+              <h3>CodeTantra &amp; LeetCode Problem Solving</h3>
+              <p>Solved 100+ coding problems on CodeTantra and practicing Data Structures &amp; Algorithms on LeetCode.</p>
+              <div class="j-tags mono"><span>+ 100+ CodeTantra</span><span>+ LeetCode DSA</span></div>
+            </div>
+            <span class="j-arrow">↗</span>
           </div>
-          <div class="card achievement-card reveal">
-            <span class="ach-icon">🧩</span>
-            <h3>LeetCode</h3>
-            <p>Solved many problems with a focus on Data Structures and Algorithms.</p>
+
+          <div class="journey-row reveal">
+            <span class="mono j-year">2023 / 03</span>
+            <div class="j-body">
+              <h3>Smt. Draupadi Devi Tripathi Kanya Intermediate College</h3>
+              <p>Senior Secondary Education &mdash; Gorakhpur, India.</p>
+              <div class="j-tags mono"><span>+ 73%</span></div>
+            </div>
+            <span class="j-arrow">↗</span>
+          </div>
+
+          <div class="journey-row reveal">
+            <span class="mono j-year">2021 / 04</span>
+            <div class="j-body">
+              <h3>Smt. Draupadi Devi Tripathi Kanya Intermediate College</h3>
+              <p>Secondary Education &mdash; Gorakhpur, India.</p>
+              <div class="j-tags mono"><span>+ 80.8%</span></div>
+            </div>
+            <span class="j-arrow">↗</span>
           </div>
         </div>
       </div>
@@ -240,24 +359,48 @@
 
     <!-- Contact -->
     <section class="section" id="contact">
-      <div class="container">
-        <h2 class="section-title reveal">Get In Touch</h2>
-        <div class="card contact-card reveal">
-          <p>I'm currently looking for internship opportunities. Feel free to reach out!</p>
-          <div class="contact-links">
-            <a href="mailto:rajcseaiml1234@gmail.com" class="contact-item">📧 rajcseaiml1234@gmail.com</a>
-            <a href="tel:+917786898038" class="contact-item">📞 +91 7786898038</a>
-            <a href="https://github.com/Raj2507aiml" target="_blank" rel="noopener noreferrer" class="contact-item">🐙 github.com/Raj2507aiml</a>
-            <a href="https://linkedin.com/in/raj-gupta" target="_blank" rel="noopener noreferrer" class="contact-item">💼 linkedin:raj-gupta</a>
+      <div class="container contact-grid">
+        <div class="contact-left reveal">
+          <span class="mono eyebrow">LET'S COLLABORATE</span>
+          <h2 class="contact-title"><em class="serif">Get in touch.</em></h2>
+          <a href="mailto:rajcseaiml1234@gmail.com" class="contact-email">rajcseaiml1234@gmail.com</a>
+          <p class="mono contact-phone">+91 7786898038</p>
+          <div class="contact-icons">
+            <a href="https://github.com/Raj2507aiml" target="_blank" rel="noopener noreferrer" class="icon-btn mono">GH</a>
+            <a href="https://linkedin.com/in/raj-gupta" target="_blank" rel="noopener noreferrer" class="icon-btn mono">IN</a>
+            <a href="mailto:rajcseaiml1234@gmail.com" class="icon-btn mono">@</a>
           </div>
         </div>
+
+        <form class="contact-form reveal" action="mailto:rajcseaiml1234@gmail.com" method="post" enctype="text/plain">
+          <input type="text" name="name" placeholder="Your name" required />
+          <input type="email" name="email" placeholder="Email address" required />
+          <textarea name="message" rows="4" placeholder="Message" required></textarea>
+          <button type="submit" class="send-btn">Send message <span>↗</span></button>
+        </form>
       </div>
     </section>
   </main>
 
+  <!-- Footer -->
   <footer class="footer">
     <div class="container">
-      <p>&copy; <span id="year"></span> Raj Gupta. Built with HTML, CSS &amp; JavaScript.</p>
+      <div class="footer-top">
+        <a href="mailto:rajcseaiml1234@gmail.com" class="mono">rajcseaiml1234@gmail.com</a>
+        <div class="footer-nav mono">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Toolkit</a>
+          <a href="#projects">Work</a>
+        </div>
+      </div>
+      <div class="footer-cta">
+        <h2><em class="serif">Let's build something.</em></h2>
+      </div>
+      <div class="footer-bottom mono">
+        <span>RAJ GUPTA &middot; &copy; <span id="year"></span>. All rights reserved.</span>
+        <a href="#home">Back to top &uarr;</a>
+      </div>
     </div>
   </footer>
 
