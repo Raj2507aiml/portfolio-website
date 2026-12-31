@@ -1,151 +1,266 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Raj Gupta | Portfolio</title>
-
-  <link rel="stylesheet" href="styleprofile.css">
-
-  <!-- Font Awesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
-  <!-- JavaScript -->
-  <script defer src="script.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raj Gupta | AI & ML Student &amp; Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Raj Gupta — B.Tech CSE (AI & ML) student at NIET Noida, full-stack developer, and problem solver." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styleprofile.css" />
 </head>
-
 <body>
-
-<!-- ===== NAVBAR ===== -->
-<header>
-  <a href="#" class="logo">MyPortfolio</a>
-
-  <i class="fas fa-bars" id="menu-icon"></i>
-
-  <nav id="navbar">
-    <a href="#home" class="nav-link active">Home</a>
-    <a href="#about" class="nav-link">About</a>
-    <a href="#skills" class="nav-link">Skills</a>
-    <a href="#projects" class="nav-link">Projects</a>
-    <a href="#contact" class="nav-link">Contact</a>
-  </nav>
-</header>
-
-<!-- ===== HOME SECTION ===== -->
-<section class="home" id="home">
-  <div class="home-img">
-    <img src="profile (2).png" alt="Profile Picture">
-  </div>
-
-  <div class="home-content">
-    <h1>Hi, I’m <span>Raj Gupta</span></h1>
-
-    <h3 class="typing-text">
-      I’m a <span id="typing"></span>
-    </h3>
-
-    <p>
-      Passionate about creating modern, responsive websites and applications.
-    </p>
-
-    <div class="social-icons">
-      <a href="https://www.linkedin.com/in/raj-gupta-b92a57326" target="_blank">
-        <i class="fa-brands fa-linkedin"></i>
-      </a>
-
-      <a href="https://github.com/Raj2507aiml" target="_blank">
-        <i class="fa-brands fa-github"></i>
-      </a>
-
-      <a href="https://www.instagram.com/raj_nigam_5904" target="_blank">
-        <i class="fa-brands fa-instagram"></i>
-      </a>
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="logo">Raj<span>.</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" title="Toggle dark/light mode">
+          <span class="theme-icon">☀️</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
+  </header>
 
-    <a href="mailto:rajcseaiml@gmail.com" class="btn">Hire Me</a>
-  </div>
-</section>
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="badge">Available for Internships</div>
+          <h1>Hi, I'm <span class="gradient-text">Raj Gupta</span></h1>
+          <p class="subtitle">B.Tech CSE (AI &amp; ML) Student @ NIET Noida &bull; Full-Stack Developer</p>
+          <p class="hero-desc">
+            Second-year B.Tech student passionate about software development and problem-solving.
+            Building clean, scalable web applications and sharpening Data Structures &amp; Algorithms.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+          <div class="social-row">
+            <a href="https://github.com/Raj2507aiml" target="_blank" rel="noopener noreferrer" class="social-pill">GitHub</a>
+            <a href="https://linkedin.com/in/raj-gupta" target="_blank" rel="noopener noreferrer" class="social-pill">LinkedIn</a>
+            <a href="mailto:rajcseaiml1234@gmail.com" class="social-pill">Email</a>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="avatar-ring">
+            <img src="profile (2).png" alt="Raj Gupta" class="avatar" />
+          </div>
+        </div>
+      </div>
+    </section>
 
-<!-- ===== ABOUT ===== -->
-<section class="about" id="about">
-  <h2 class="section-title">About Me</h2>
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title reveal">About Me</h2>
+        <div class="card about-card reveal">
+          <p>
+            I am a second-year B.Tech student at <strong>Noida Institute of Engineering And Technology (NIET), Noida</strong>,
+            specializing in <strong>Artificial Intelligence and Machine Learning</strong>. I am passionate about software development,
+            full-stack web engineering, and algorithmic problem-solving, and I am actively seeking an internship opportunity to
+            apply and expand my skills in a real-world engineering environment.
+          </p>
+        </div>
+      </div>
+    </section>
 
-  <p>
-    I am Raj Gupta, a B.Tech CSE (AI & ML) student.
-    I love building responsive websites and learning new technologies.
-    Currently focusing on Web Development, DSA, and AI/ML.
-  </p>
+    <!-- Technical Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <h2 class="section-title reveal">Technical Skills</h2>
+        <div class="skills-grid">
+          <div class="card skill-card reveal">
+            <h3>Languages</h3>
+            <div class="tag-list">
+              <span class="tag">C</span>
+              <span class="tag">C++</span>
+              <span class="tag">Python</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </div>
+          <div class="card skill-card reveal">
+            <h3>Frontend</h3>
+            <div class="tag-list">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">React</span>
+            </div>
+          </div>
+          <div class="card skill-card reveal">
+            <h3>Backend &amp; Database</h3>
+            <div class="tag-list">
+              <span class="tag">Node.js</span>
+              <span class="tag">Express</span>
+              <span class="tag">MySQL</span>
+            </div>
+          </div>
+          <div class="card skill-card reveal">
+            <h3>Tools &amp; Platforms</h3>
+            <div class="tag-list">
+              <span class="tag">Git</span>
+              <span class="tag">GitHub</span>
+              <span class="tag">VS Code</span>
+              <span class="tag">Vercel</span>
+              <span class="tag">Firebase</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <a href="resume.pdf" class="btn" download>Download Resume</a>
-</section>
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="section-title reveal">Projects</h2>
+        <div class="projects-grid">
+          <article class="card project-card reveal">
+            <div class="project-header">
+              <h3>Daily Work Log</h3>
+              <span class="project-date">Dec 2025 – Present</span>
+            </div>
+            <p class="project-desc">
+              Developed a full-stack application to track daily productivity and log work hours with a clean dashboard interface.
+              Implemented secure user authentication and CRUD operations to manage work entries efficiently.
+            </p>
+            <div class="tag-list">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">MySQL</span>
+            </div>
+          </article>
 
-<!-- ===== SKILLS ===== -->
-<section class="skills" id="skills">
-  <h2 class="section-title">My Skills</h2>
+          <article class="card project-card reveal">
+            <div class="project-header">
+              <h3>Intern_Pro</h3>
+              <span class="project-date">Dec 2024 – Dec 2025</span>
+            </div>
+            <p class="project-desc">
+              Developed a full-stack internship and work-tracking platform that enables users to manage tasks, monitor progress,
+              and maintain organised work records through a modern web interface. Implemented user authentication, task tracking,
+              progress management, and responsive dashboard features. Deployed on Vercel and managed with GitHub.
+            </p>
+            <div class="tag-list">
+              <span class="tag">React</span>
+              <span class="tag">Vite</span>
+              <span class="tag">Firebase</span>
+              <span class="tag">Vercel</span>
+              <span class="tag">GitHub</span>
+            </div>
+          </article>
 
-  <div class="skill-box"><span>HTML</span></div>
-  <div class="skill-box"><span>CSS</span></div>
-  <div class="skill-box"><span>JavaScript</span></div>
-  <div class="skill-box"><span>React</span></div>
-  <div class="skill-box"><span>Node.js</div>
-  <div class="skill-box"><span>MySql</div>
-  <div class="skill-box"><span>C++</div>
-  <div class="skill-box"><span>Python</div>
-  
-</section>
+          <article class="card project-card reveal">
+            <div class="project-header">
+              <h3>Portfolio Website</h3>
+              <span class="project-date">Nov 2025</span>
+            </div>
+            <p class="project-desc">
+              Designed and developed a responsive personal portfolio to showcase technical skills, projects, and contact information.
+              Implemented smooth navigation, animated transitions, and optimized the site for mobile and desktop views.
+            </p>
+            <div class="tag-list">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-<!-- ===== PROJECTS ===== -->
-<section class="projects" id="projects">
-  <h2 class="section-title">Projects</h2>
+    <!-- Education -->
+    <section class="section" id="education">
+      <div class="container">
+        <h2 class="section-title reveal">Education</h2>
+        <div class="timeline">
+          <div class="card timeline-item reveal">
+            <div class="timeline-head">
+              <h3>Noida Institute of Engineering And Technology (NIET)</h3>
+              <span class="project-date">Expected: 2028</span>
+            </div>
+            <p class="timeline-sub">B.Tech in Computer Science and Engineering (AI &amp; ML) &bull; Noida, India</p>
+          </div>
+          <div class="card timeline-item reveal">
+            <div class="timeline-head">
+              <h3>Smt. Draupadi Devi Tripathi Kanya Intermediate College</h3>
+              <span class="project-date">2023</span>
+            </div>
+            <p class="timeline-sub">Senior Secondary Education &bull; Gorakhpur, India &bull; <strong>73%</strong></p>
+          </div>
+          <div class="card timeline-item reveal">
+            <div class="timeline-head">
+              <h3>Smt. Draupadi Devi Tripathi Kanya Intermediate College</h3>
+              <span class="project-date">2021</span>
+            </div>
+            <p class="timeline-sub">Secondary Education &bull; Gorakhpur, India &bull; <strong>80.8%</strong></p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <div class="project-card">
-    <h3>Portfolio Website</h3>
-    <p>Responsive portfolio using HTML, CSS & JavaScript</p>
-    <a href="#" class="btn">View</a>
-  </div>
+    <!-- Achievements -->
+    <section class="section" id="achievements">
+      <div class="container">
+        <h2 class="section-title reveal">Achievements</h2>
+        <div class="achievements-grid">
+          <div class="card achievement-card reveal">
+            <span class="ach-icon">💻</span>
+            <h3>CodeTantra</h3>
+            <p>Solved <strong>100+</strong> coding problems on the CodeTantra platform.</p>
+          </div>
+          <div class="card achievement-card reveal">
+            <span class="ach-icon">⚡</span>
+            <h3>Problem Solving</h3>
+            <p>Consistently improving problem-solving skills through daily practice and contest participation.</p>
+          </div>
+          <div class="card achievement-card reveal">
+            <span class="ach-icon">🧩</span>
+            <h3>LeetCode</h3>
+            <p>Solved many problems with a focus on Data Structures and Algorithms.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <div class="project-card">
-    <h3>
-        <a>
-            <i class="fab fa-github"></i> Daily Work Log
-        </a>
-    </h3>
-    <p>Full-stack productivity tracker built with Node.js and MySQL.</p>
-    <a href="https://github.com/Raj2507aiml/daily-work-log" class="btn" target="_blank">
-        View on GitHub
-    </a>
-</div>
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <h2 class="section-title reveal">Get In Touch</h2>
+        <div class="card contact-card reveal">
+          <p>I'm currently looking for internship opportunities. Feel free to reach out!</p>
+          <div class="contact-links">
+            <a href="mailto:rajcseaiml1234@gmail.com" class="contact-item">📧 rajcseaiml1234@gmail.com</a>
+            <a href="tel:+917786898038" class="contact-item">📞 +91 7786898038</a>
+            <a href="https://github.com/Raj2507aiml" target="_blank" rel="noopener noreferrer" class="contact-item">🐙 github.com/Raj2507aiml</a>
+            <a href="https://linkedin.com/in/raj-gupta" target="_blank" rel="noopener noreferrer" class="contact-item">💼 linkedin:raj-gupta</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
-<div class="project-card">
-    <h3>
-        <a>
-            <i class="fab fa-github"></i> Student Attendance Management
-        </a>
-    </h3>
-    <p>Automated system for recording and tracking student presence.</p>
-    <a href="https://github.com/Raj2507aiml/attendance-management" class="btn" target="_blank">
-        View on GitHub
-    </a>
-</div>
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Raj Gupta. Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
 
-</section>
-
-<!-- ===== CONTACT ===== -->
-<section class="contact" id="contact">
-  <h2 class="section-title">Contact Me</h2>
-
-  <p>Email: <span>rajcseaiml@gmail.com</span></p>
-  <p>
-    LinkedIn:
-    <a href="https://www.linkedin.com/in/raj-gupta-b92a57326" target="_blank">
-      Raj Gupta
-    </a>
-  </p>
-  <p>Phone: <span>7786898038</span></p>
-
-  <a href="mailto:rajcseaiml@gmail.com" class="btn">Send Email</a>
-</section>
-
+  <script src="script.js"></script>
 </body>
 </html>
-
