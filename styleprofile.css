@@ -571,6 +571,9 @@ body {
 
 .work-media {
   position: relative;
+  max-width: 480px;
+  width: 100%;
+  margin-inline: auto;
 }
 
 .wire-frame {
@@ -592,9 +595,11 @@ body {
 
 .media-img {
   width: 100%;
+  max-height: 270px;
   display: block;
   aspect-ratio: 16 / 9;
   object-fit: cover;
+  object-position: top center;
 }
 
 .media-tag {
