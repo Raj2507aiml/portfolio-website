@@ -14,6 +14,7 @@ window.addEventListener('scroll', () => {
   }
 });
 
+
 // Mobile drawer toggle
 const menuBtn = document.getElementById('menuBtn');
 const drawer = document.getElementById('drawer');
